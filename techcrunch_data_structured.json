@@ -1,0 +1,45 @@
+[
+    {
+        "title": "Sources: Project SGLang spins out as RadixArk with $400M valuation as inference market explodes",
+        "link": "https://techcrunch.com/2026/01/21/sources-project-sglang-spins-out-as-radixark-with-400m-valuation-as-inference-market-explodes/",
+        "date": "Wed, 21 Jan 2026 23:24:14 +0000",
+        "startup": "RadixArk",
+        "amount": "about $400 million",
+        "currency": "",
+        "investors": [
+            "Accel",
+            "Intel CEO Lip-Bu Tan"
+        ],
+        "round_type": "funding round"
+    },
+    {
+        "title": "Zipline charts drone delivery expansion with $600M in new funding",
+        "link": "https://techcrunch.com/2026/01/21/zipline-charts-drone-delivery-expansion-with-600m-in-new-funding/",
+        "date": "Wed, 21 Jan 2026 18:33:33 +0000",
+        "startup": "Zipline",
+        "amount": 600000000,
+        "currency": null,
+        "investors": [
+            "Fidelity Management & Research Company",
+            "Baillie Gifford",
+            "Valor Equity Partners",
+            "Tiger Global"
+        ],
+        "round_type": "Series Unknown"
+    },
+    {
+        "title": "PraxisPro raises $6M seed from AlleyCorp to coach medical sales reps",
+        "link": "https://techcrunch.com/2026/01/21/praxispro-raises-6m-seed-from-alleycorp-to-coach-medical-sales-reps/",
+        "date": "Wed, 21 Jan 2026 14:00:00 +0000",
+        "startup": "PraxisPro",
+        "amount": 6000000,
+        "currency": "USD",
+        "investors": [
+            "AlleyCorp",
+            "Flybridge",
+            "South Loop Ventures",
+            "Zeal Capital Partners"
+        ],
+        "round_type": "Seed"
+    }
+]

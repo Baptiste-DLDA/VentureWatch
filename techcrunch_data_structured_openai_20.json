@@ -1,0 +1,173 @@
+[
+    {
+        "title": "Obvious Ventures lands fund five with a 360-degree view of planetary, human, economic health",
+        "link": "https://techcrunch.com/2026/01/26/obvious-ventures-lands-fund-five-with-a-360-degree-view-of-planetary-human-economic-health/",
+        "date": "Mon, 26 Jan 2026 18:00:00 +0000",
+        "startup": "Zanskar",
+        "amount": 115000000,
+        "currency": "USD",
+        "investors": [
+            "Obvious Ventures"
+        ],
+        "round_type": "Series C"
+    },
+    {
+        "title": "VC firm 2150 raises €210M fund to solve cities’ climate challenges",
+        "link": "https://techcrunch.com/2026/01/26/vc-firm-2150-raises-e210m-fund-to-solve-cities-climate-challenges/",
+        "date": "Mon, 26 Jan 2026 17:29:35 +0000",
+        "startup": "2150",
+        "amount": 210000000,
+        "currency": "EUR",
+        "investors": [
+            "Chr. Augustinus Fabrikker",
+            "Church Pension Group",
+            "Danish sovereign fund EIFO",
+            "Fund of Funds Carbon Equity",
+            "Novo Holdings",
+            "Islandbridge Capital",
+            "Security Trading Oy",
+            "Viessmann Generations Group"
+        ],
+        "round_type": "second fund"
+    },
+    {
+        "title": "What is Bending Spoons? The little-known firm behind Vimeo’s sweeping layoffs",
+        "link": "https://techcrunch.com/2026/01/25/what-is-bending-spoons-everything-to-know-about-aols-acquirer/",
+        "date": "Sun, 25 Jan 2026 16:25:19 +0000",
+        "startup": "Bending Spoons",
+        "amount": 270000000,
+        "currency": "USD",
+        "investors": [
+            "T. Rowe Price",
+            "Baillie Gifford",
+            "Cox Enterprises",
+            "Durable Capital Partners",
+            "Fidelity"
+        ],
+        "round_type": "Series A"
+    },
+    {
+        "title": "Former Sequoia partner’s new startup uses AI to negotiate your calendar for you",
+        "link": "https://techcrunch.com/2026/01/22/former-sequoia-partners-new-startup-uses-ai-to-negotiate-your-calendar-for-you/",
+        "date": "Fri, 23 Jan 2026 02:29:24 +0000",
+        "startup": "Blockit",
+        "amount": 5000000,
+        "currency": "USD",
+        "investors": [
+            "Sequoia Capital"
+        ],
+        "round_type": "Seed"
+    },
+    {
+        "title": "Voice AI engine and OpenAI partner LiveKit hits $1B valuation",
+        "link": "https://techcrunch.com/2026/01/22/voice-ai-engine-and-openai-partner-livekit-hits-1b-valuation/",
+        "date": "Thu, 22 Jan 2026 22:44:29 +0000",
+        "startup": "LiveKit",
+        "amount": 100000000,
+        "currency": "USD",
+        "investors": [
+            "Index Ventures",
+            "Altimeter Capital Management",
+            "Hanabi Capital",
+            "Redpoint Ventures"
+        ],
+        "round_type": "Series A"
+    },
+    {
+        "title": "Inference startup Inferact lands $150M to commercialize vLLM",
+        "link": "https://techcrunch.com/2026/01/22/inference-startup-inferact-lands-150m-to-commercialize-vllm/",
+        "date": "Thu, 22 Jan 2026 22:42:00 +0000",
+        "startup": "Inferact",
+        "amount": 150000000,
+        "currency": "USD",
+        "investors": [
+            "Andreessen Horowitz",
+            "Lightspeed Venture Partners",
+            "a16z"
+        ],
+        "round_type": "Seed"
+    },
+    {
+        "title": "Former CEO of celeb fav gym Dogpound launches $5M fund to back wellness companies",
+        "link": "https://techcrunch.com/2026/01/22/former-ceo-of-celeb-fav-gym-dogpound-launches-5m-fund-to-back-wellness-companies/",
+        "date": "Thu, 22 Jan 2026 18:00:00 +0000",
+        "startup": "Crush It Ventures",
+        "amount": 5000000,
+        "currency": "USD",
+        "investors": [],
+        "round_type": "Fund I"
+    },
+    {
+        "title": "Sources: Project SGLang spins out as RadixArk with $400M valuation as inference market explodes",
+        "link": "https://techcrunch.com/2026/01/21/sources-project-sglang-spins-out-as-radixark-with-400m-valuation-as-inference-market-explodes/",
+        "date": "Wed, 21 Jan 2026 23:24:14 +0000",
+        "startup": "RadixArk",
+        "amount": "400 million",
+        "currency": "USD",
+        "investors": [
+            "Accel",
+            "Lip-Bu Tan"
+        ],
+        "round_type": "unknown"
+    },
+    {
+        "title": "Zipline charts drone delivery expansion with $600M in new funding",
+        "link": "https://techcrunch.com/2026/01/21/zipline-charts-drone-delivery-expansion-with-600m-in-new-funding/",
+        "date": "Wed, 21 Jan 2026 18:33:33 +0000",
+        "startup": "Zipline",
+        "amount": 600000000,
+        "currency": "USD",
+        "investors": [
+            "Fidelity Management & Research Company",
+            "Baillie Gifford",
+            "Valor Equity Partners",
+            "Tiger Global"
+        ],
+        "round_type": "Series A"
+    },
+    {
+        "title": "PraxisPro raises $6M seed from AlleyCorp to coach medical sales reps",
+        "link": "https://techcrunch.com/2026/01/21/praxispro-raises-6m-seed-from-alleycorp-to-coach-medical-sales-reps/",
+        "date": "Wed, 21 Jan 2026 14:00:00 +0000",
+        "startup": "PraxisPro",
+        "amount": 6000000,
+        "currency": "USD",
+        "investors": [
+            "AlleyCorp",
+            "Flybridge",
+            "South Loop Ventures",
+            "Zeal Capital Partners"
+        ],
+        "round_type": "Seed"
+    },
+    {
+        "title": "One-time hot insurance tech Ethos poised to be one of the first tech IPO of the year",
+        "link": "https://techcrunch.com/2026/01/20/one-time-hot-insurance-tech-ethos-poised-to-be-first-tech-ipo-of-the-year/",
+        "date": "Tue, 20 Jan 2026 23:36:32 +0000",
+        "startup": "Ethos Technologies",
+        "amount": 102600000,
+        "currency": "USD",
+        "investors": [
+            "Sequoia",
+            "Accel",
+            "GV",
+            "SoftBank",
+            "General Catalyst",
+            "Heroic Ventures"
+        ],
+        "round_type": "IPO"
+    },
+    {
+        "title": "Retail startup Another raises a $2.5M seed to help sell excess inventory",
+        "link": "https://techcrunch.com/2026/01/20/retail-startup-another-raises-a-2-5m-seed-to-help-sell-excess-inventory/",
+        "date": "Tue, 20 Jan 2026 18:00:52 +0000",
+        "startup": "Another",
+        "amount": 2500000,
+        "currency": "USD",
+        "investors": [
+            "Anthemis FIL",
+            "Westbound"
+        ],
+        "round_type": "Seed"
+    }
+]
